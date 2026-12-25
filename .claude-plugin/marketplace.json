@@ -1,0 +1,19 @@
+{
+  "name": "nikolay-e",
+  "description": "Plugins by Nikolay Eremeev",
+  "owner": {
+    "name": "Nikolay Eremeev"
+  },
+  "plugins": [
+    {
+      "name": "diffctx",
+      "description": "Selects the minimum code an LLM needs to review a git diff",
+      "homepage": "https://diffctx.com",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nikolay-e/diffctx.git",
+        "path": "plugin"
+      }
+    }
+  ]
+}
